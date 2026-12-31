@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-31",
+  "session": {
+    "timestamp": "2026-12-31T21:34:07.465723",
+    "symbols_analyzed": 5,
+    "signals": [
+      {
+        "symbol": "AAPL",
+        "action": "hold",
+        "confidence": 0.5,
+        "reasoning": [
+          "Confidence 0.50 below threshold 0.6"
+        ],
+        "current_price": 337.3299865722656,
+        "stop_loss": null,
+        "take_profit": null,
+        "analysis": {
+          "symbol": "AAPL",
+          "trend_direction": "neutral",
+          "trend_strength": 1.8110874618379265,
+          "indicators": {
+            "sma_short": 340.26100463867186,
+            "sma_long": 340.905500793457,
+            "ema_short": 340.5263088913534,
+            "current_price": 337.3299865722656,
+            "momentum": -2.7447079036258684,
+            "volume_ratio": 0.6492167425879642,
+            "volatility": 1.5155026808260745,
+            "rsi": 45.25901464405468,
+            "macd": -1.4584595521879464,
+            "macd_signal": -1.719090346696222,
+            "bb_upper": 356.13354483106616,
+            "bb_middle": 340.905500793457,
+            "bb_lower": 325.67745675584786,
+            "trend_strength": 1.8110874618379265
+          },
+          "ai_analysis": null,
+          "price_prediction": null,
+          "timestamp": "2026-12-31T21:34:07.774465"
+        },
+        "timestamp": "2026-12-31T21:34:07.774497"
+      },
+      {
+        "symbol": "MSFT",
+        "action": "hold",
+        "confidence": 0.5,
+        "reasoning": [
+          "Confidence 0.50 below threshold 0.6"
+        ],
+        "current_price": 457.30999755859375,
+        "stop_loss": null,
+        "take_profit": null,
+        "analysis": {
+          "symbol": "MSFT",
+          "trend_direction": "neutral",
+          "trend_strength": 0.9020443751845036,
+          "indicators": {
+            "sma_short": 458.09100341796875,
+            "sma_long": 452.28150329589846,
+            "ema_short": 457.92023625002804,
+            "current_price": 457.30999755859375,
+            "momentum": -2.098004345934278,
+            "volume_ratio": 0.5871979319889253,
+            "volatility": 2.3258327457617076,
+            "rsi": 60.665295137701925,
+            "macd": -6.42146742473858,
+            "macd_signal": -10.300110282293662,
+            "bb_upper": 482.78464419982737,
+            "bb_middle": 452.28150329589846,
+            "bb_lower": 421.77836239196955,
+            "trend_strength": 0.9020443751845036
+          },
+          "ai_analysis": null,
+          "price_prediction": null,
+          "timestamp": "2026-12-31T21:34:07.929238"
+        },
+        "timestamp": "2026-12-31T21:34:07.929269"
+      },
+      {
+        "symbol": "GOOGL",
+        "action": "hold",
+        "confidence": 0.5,
+        "reasoning": [
+          "Confidence 0.50 below threshold 0.6"
+        ],
+        "current_price": 281.25,
+        "stop_loss": null,
+        "take_profit": null,
+        "analysis": {
+          "symbol": "GOOGL",
+          "trend_direction": "neutral",
+          "trend_strength": 1.42233751001659,
+          "indicators": {
+            "sma_short": 286.38300170898435,
+            "sma_long": 281.56575775146484,
+            "ema_short": 284.11345014522885,
+            "current_price": 281.25,
+            "momentum": -3.5113654733177935,
+            "volume_ratio": 0.6874596893352821,
+            "volatility": 2.4687287290038755,
+            "rsi": 58.76346359902118,
+            "macd": 1.0698582368437428,
+            "macd_signal": 0.6395932312026709,
+            "bb_upper": 300.30571435390857,
+            "bb_middle": 281.56575775146484,
+            "bb_lower": 262.8258011490211,
+            "trend_strength": 1.42233751001659
+          },
+          "ai_analysis": null,
+          "price_prediction": null,
+          "timestamp": "2026-12-31T21:34:08.064764"
+        },
+        "timestamp": "2026-12-31T21:34:08.064797"
+      },
+      {
+        "symbol": "AMZN",
+        "action": "hold",
+        "confidence": 0.5,
+        "reasoning": [
+          "Confidence 0.50 below threshold 0.6"
+        ],
+        "current_price": 270.0199890136719,
+        "stop_loss": null,
+        "take_profit": null,
+        "analysis": {
+          "symbol": "AMZN",
+          "trend_direction": "bullish",
+          "trend_strength": 1.930832917278196,
+          "indicators": {
+            "sma_short": 270.35999450683596,
+            "sma_long": 262.29299545288086,
+            "ema_short": 269.12599510474854,
+            "current_price": 270.0199890136719,
+            "momentum": 4.343454010122761,
+            "volume_ratio": 0.6932084772451869,
+            "volatility": 2.2495234938533795,
+            "rsi": 79.18235201211147,
+            "macd": 4.686735801903353,
+            "macd_signal": 3.5752760766155136,
+            "bb_upper": 280.7913136810232,
+            "bb_middle": 262.29299545288086,
+            "bb_lower": 243.7946772247385,
+            "trend_strength": 1.930832917278196
+          },
+          "ai_analysis": null,
+          "price_prediction": null,
+          "timestamp": "2026-12-31T21:34:08.188951"
+        },
+        "timestamp": "2026-12-31T21:34:08.188983"
+      },
+      {
+        "symbol": "TSLA",
+        "action": "hold",
+        "confidence": 0.5,
+        "reasoning": [
+          "Confidence 0.50 below threshold 0.6"
+        ],
+        "current_price": 389.989990234375,
+        "stop_loss": null,
+        "take_profit": null,
+        "analysis": {
+          "symbol": "TSLA",
+          "trend_direction": "neutral",
+          "trend_strength": 2.052960223286112,
+          "indicators": {
+            "sma_short": 388.8199951171875,
+            "sma_long": 379.73999786376953,
+            "ema_short": 386.1277536876581,
+            "current_price": 389.989990234375,
+            "momentum": -8.185803449443247,
+            "volume_ratio": 0.7701360402009712,
+            "volatility": 3.9873171221702854,
+            "rsi": 79.87236282444975,
+            "macd": 0.921179671989421,
+            "macd_signal": -0.9105586059238567,
+            "bb_upper": 421.0013345298265,
+            "bb_middle": 379.73999786376953,
+            "bb_lower": 338.47866119771254,
+            "trend_strength": 2.052960223286112
+          },
+          "ai_analysis": null,
+          "price_prediction": null,
+          "timestamp": "2026-12-31T21:34:08.336467"
+        },
+        "timestamp": "2026-12-31T21:34:08.336498"
+      }
+    ],
+    "orders": [],
+    "portfolio": {
+      "balance": 100000.0,
+      "positions": []
+    }
+  },
+  "portfolio": {
+    "cash_balance": 100000.0,
+    "position_value": 0,
+    "total_value": 100000.0,
+    "positions": [],
+    "timestamp": "2026-12-31T21:34:08.336890"
+  }
+}
